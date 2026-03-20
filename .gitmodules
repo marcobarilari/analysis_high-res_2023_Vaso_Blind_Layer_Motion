@@ -1,0 +1,3 @@
+[submodule "/Volumes/PAUL/datalad/analysis_high-res_2023_Vaso_Blind_Layer_Motion/code/lib/layer-MAP"]
+	path = /Volumes/PAUL/datalad/analysis_high-res_2023_Vaso_Blind_Layer_Motion/code/lib/layer-MAP
+	url = https://github.com/marcobarilari/layer-MAP.git
